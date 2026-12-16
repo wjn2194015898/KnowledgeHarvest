@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "name": "酷壳 CoolShell (工程底层)",
+      "url": "https://coolshell.cn/feed",
+      "category": "脑力热身",
+      "enabled": true
+    },
+    {
+      "name": "卡瓦邦噶 (系统与开发)",
+      "url": "https://www.kawabangga.com/feed",
+      "category": "脑力热身",
+      "enabled": true
+    },
+    {
+      "name": "Hacker News 150+ 精选",
+      "url": "https://hnrss.org/frontpage?points=150",
+      "category": "英文语感",
+      "enabled": true
+    },
+    {
+      "name": "Simon Willison (AI 实战)",
+      "url": "https://simonwillison.net/atom/everything/",
+      "category": "英文语感",
+      "enabled": true
+    },
+    {
+      "name": "PetaPixel (光影与视觉叙事)",
+      "url": "https://petapixel.com/feed/",
+      "category": "灵感美学",
+      "enabled": true
+    },
+    {
+      "name": "少数派 (创作与效率流)",
+      "url": "https://sspai.com/feed",
+      "category": "灵感美学",
+      "enabled": true
+    }
+  ]
+}
